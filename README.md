@@ -44,7 +44,7 @@ The skill uses the open [Agent Skills](https://agentskills.io) format: a folder 
 **Quickest, for most agents**: the [skills CLI](https://github.com/vercel-labs/skills) asks which agents to install for (`-g` installs for your user instead of the current project):
 
 ```bash
-npx skills add <you>/character-and-motion-psychology
+npx skills add ulascandundar/character-and-motion-psychology
 ```
 
 **Or clone it into the folder your agent reads:**
@@ -61,7 +61,7 @@ npx skills add <you>/character-and-motion-psychology
 For example, one clone into `~/.agents/skills/` serves Codex, Gemini CLI and OpenCode:
 
 ```bash
-git clone https://github.com/<you>/character-and-motion-psychology ~/.agents/skills/character-and-motion-psychology
+git clone https://github.com/ulascandundar/character-and-motion-psychology ~/.agents/skills/character-and-motion-psychology
 ```
 
 These paths were checked against each tool's documentation in December 2026 and change between releases; if the skill does not show up, check your tool's docs. Some tools ask you to enable skills in their settings first (Gemini CLI, for example).
