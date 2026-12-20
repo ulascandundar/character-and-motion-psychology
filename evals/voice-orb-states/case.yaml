@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: voice-orb-states
+expected_outcome: |
+  A state model where each state signals something distinct and legible, tied to the user's voice (contingent), with turn-taking-aware timings, an honest thinking state, error/uncertainty handling, battery-aware rendering, and reduced motion.

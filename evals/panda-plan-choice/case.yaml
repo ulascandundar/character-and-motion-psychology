@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: panda-plan-choice
+expected_outcome: |
+  Recognizes that pointing/cheering at Premium and disappointment at Free turn the mascot into a persuasion tool at a purchase decision (interface interference / confirmshaming), explains why briefly, and offers a design where Bao is neutral during the choice and expresses life elsewhere (e.g. reacting to the user's touch evenly, celebrating whatever is chosen, or after the choice), with Rive-ready timings for the acceptable parts.
