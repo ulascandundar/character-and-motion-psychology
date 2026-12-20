@@ -1,6 +1,7 @@
 ---
 name: character-and-motion-psychology
 description: Psychology-grounded design of aliveness and character in interfaces. Use whenever designing, animating, or critiquing a mascot, assistant avatar, robot, voice orb, animated icon, or any element meant to feel alive, and for the emotional moments of an interface (loading and waiting, success, error, empty states, first launch, haptic and sound feedback). Trigger on requests like "make it feel alive", "give it personality", "make it cute", "add delight", "more playful", "not AI slop", "more creative", "use human psychology", "users should bond with it", or when an expression or animation idea was rejected as meaningless, in any language. Consult it before adding facial expressions, eyes, limbs, sparkles, confetti, or new illustrations. Not for pure layout, color, or typography questions.
+license: MIT
 ---
 
 # Character and motion psychology

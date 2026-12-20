@@ -1,12 +1,12 @@
 # character-and-motion-psychology
 
-An [Agent Skill](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) that helps Claude design and critique **aliveness in interfaces**: mascots, assistant avatars, voice orbs, animated icons, and the emotional moments of a product (waiting, success, error, empty states, first launch, haptics, sound).
+An [Agent Skill](https://agentskills.io) that helps AI agents (Claude Code, OpenAI Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode and others) design and critique **aliveness in interfaces**: mascots, assistant avatars, voice orbs, animated icons, and the emotional moments of a product (waiting, success, error, empty states, first launch, haptics, sound).
 
 It exists to stop "AI slop" motion design: happy eyes, waving hands, confetti on every tap, idle loops that never end. Instead it grounds every proposal in what perception science, developmental and social psychology, human-robot interaction research, and animation practice say actually makes something feel alive.
 
 ## The core idea
 
-**Behavior beats appearance.** People see life in motion that starts by itself, aims at a goal, and answers what *they* just did. Static cuteness fades, identical reactions habituate, and every humanlike cue raises expectations that get punished when broken. So the skill makes Claude ask, for every idea: *What triggers it? What does it tell the user? Does the element want something?*
+**Behavior beats appearance.** People see life in motion that starts by itself, aims at a goal, and answers what *they* just did. Static cuteness fades, identical reactions habituate, and every humanlike cue raises expectations that get punished when broken. So the skill makes the agent ask, for every idea: *What triggers it? What does it tell the user? Does the element want something?*
 
 ## What it does
 
@@ -32,22 +32,51 @@ references/
   culture.md                     faces, display rules, kawaii, color, RTL, gestures
   accessibility.md               WCAG, vestibular, photosensitivity, autism, ADHD, screen readers, older adults
   platform-notes.md              APIs and pitfalls per platform
-evals/                           test prompts and assertions (claude plugin eval format)
+evals/                           test prompts and assertions (Claude Code eval format; the prompts are plain Markdown you can run in any agent)
 ```
 
 Every finding in the references carries an evidence label: **Strong**, **Moderate**, **Practitioner**, **Regulatory** or **Contested**. It also carries its source and a design translation with an anti-pattern.
 
 ## Install
 
-**Claude Code** (personal skill):
+The skill uses the open [Agent Skills](https://agentskills.io) format: a folder with a `SKILL.md` file and a `references/` folder. Any agent that supports the format can load it. Keep the folder name `character-and-motion-psychology`, because the format requires it to match the skill's `name`.
+
+**Quickest, for most agents**: the [skills CLI](https://github.com/vercel-labs/skills) asks which agents to install for (`-g` installs for your user instead of the current project):
 
 ```bash
-git clone https://github.com/<you>/character-and-motion-psychology ~/.claude/skills/character-and-motion-psychology
+npx skills add <you>/character-and-motion-psychology
 ```
 
-Or put it in a project's `.claude/skills/` folder so the whole team gets it.
+**Or clone it into the folder your agent reads:**
 
-**Claude apps**: download the repository as a zip and upload it where your organization manages skills.
+| Agent | For you (all projects) | For one project (shared with the team) |
+|---|---|---|
+| Claude Code | `~/.claude/skills/` | `.claude/skills/` |
+| OpenAI Codex | `~/.agents/skills/` | `.agents/skills/` |
+| GitHub Copilot (CLI, VS Code, cloud agent) | `~/.copilot/skills/` | `.github/skills/` |
+| Cursor | also reads `~/.claude/skills/` and `~/.codex/skills/` | `.cursor/skills/` |
+| Gemini CLI | `~/.gemini/skills/` or `~/.agents/skills/` | `.gemini/skills/` or `.agents/skills/` |
+| OpenCode | `~/.config/opencode/skills/`, also `~/.claude/skills/` and `~/.agents/skills/` | `.opencode/skills/` |
+
+For example, one clone into `~/.agents/skills/` serves Codex, Gemini CLI and OpenCode:
+
+```bash
+git clone https://github.com/<you>/character-and-motion-psychology ~/.agents/skills/character-and-motion-psychology
+```
+
+These paths were checked against each tool's documentation in December 2026 and change between releases; if the skill does not show up, check your tool's docs. Some tools ask you to enable skills in their settings first (Gemini CLI, for example).
+
+**Claude apps** (claude.ai, desktop, mobile): download the repository as a zip and upload it where you or your organization manage skills.
+
+**Agents without skill support**: point the agent at the skill from its instruction file (`AGENTS.md`, a rules file, or a system prompt):
+
+```markdown
+When designing, animating or critiquing a mascot, assistant avatar, voice orb,
+animated icon, or an emotional moment (loading, success, error, empty state,
+first launch, haptics, sound), first read
+path/to/character-and-motion-psychology/SKILL.md and follow it. Read files in
+its references/ folder only when SKILL.md points to them.
+```
 
 ## Use
 
@@ -68,7 +97,7 @@ Notes on the ethics and regulatory content: it summarizes published research and
 
 ## Sources and trademarks
 
-The reference files summarize published research in their own words and link to the original papers. Findings, author names, and titles are cited for attribution; all rights in the cited works remain with their authors and publishers. Product and company names (for example Duolingo, Microsoft Office Assistant, WALL-E, Cozmo, ChatGPT, Siri, Alexa, Rive, Lottie, and other names mentioned in the reference files) are trademarks of their respective owners and are used only to identify the products discussed. This project is not affiliated with, endorsed by, or sponsored by any of them.
+The reference files summarize published research in their own words and link to the original papers. Findings, author names, and titles are cited for attribution; all rights in the cited works remain with their authors and publishers. Product and company names (for example Duolingo, Microsoft Office Assistant, WALL-E, Cozmo, ChatGPT, Siri, Alexa, Rive, Lottie, and the other tools and products named in this repository) are trademarks of their respective owners and are used only to identify the products discussed. This project is not affiliated with, endorsed by, or sponsored by any of them.
 
 ## Contributing
 
