@@ -21,6 +21,7 @@ It exists to stop "AI slop" motion design: happy eyes, waving hands, confetti on
 ## What's inside
 
 ```
+.claude-plugin/                  Claude Code plugin and marketplace manifests
 SKILL.md                         workflow, levers, slop test, guardrails, templates, timing cheat sheet
 references/
   core-aliveness.md              animacy, contingency, gaze, rhythm, cuteness, uncanny valley, CASA, pratfall
@@ -40,6 +41,14 @@ Every finding in the references carries an evidence label: **Strong**, **Moderat
 ## Install
 
 The skill uses the open [Agent Skills](https://agentskills.io) format: a folder with a `SKILL.md` file and a `references/` folder. Any agent that supports the format can load it. Keep the folder name `character-and-motion-psychology`, because the format requires it to match the skill's `name`.
+
+**Claude Code, as a plugin**: the repository is also a plugin marketplace, so Claude Code can install it and keep it updated. Run this inside Claude Code (version 2.1.275 or later):
+
+```
+/plugin install character-and-motion-psychology --marketplace ulascandundar/character-and-motion-psychology
+```
+
+On older versions, add the marketplace first with `/plugin marketplace add ulascandundar/character-and-motion-psychology`, then run `/plugin install character-and-motion-psychology@ulascandundar`.
 
 **Quickest, for most agents**: the [skills CLI](https://github.com/vercel-labs/skills) asks which agents to install for (`-g` installs for your user instead of the current project):
 

@@ -1,0 +1,17 @@
+{
+  "name": "ulascandundar",
+  "description": "Agent skills by Ulaş Can Dündar.",
+  "owner": {
+    "name": "Ulaş Can Dündar",
+    "url": "https://github.com/ulascandundar"
+  },
+  "plugins": [
+    {
+      "name": "character-and-motion-psychology",
+      "source": "./",
+      "description": "Psychology-grounded design and critique of aliveness in interfaces: mascots, assistant avatars, voice orbs, animated icons, and emotional moments.",
+      "category": "design",
+      "tags": ["motion-design", "animation", "mascot", "ux", "accessibility"]
+    }
+  ]
+}

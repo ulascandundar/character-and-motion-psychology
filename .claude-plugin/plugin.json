@@ -1,0 +1,23 @@
+{
+  "name": "character-and-motion-psychology",
+  "displayName": "Character and Motion Psychology",
+  "version": "1.0.0",
+  "description": "Psychology-grounded design and critique of aliveness in interfaces: mascots, assistant avatars, voice orbs, animated icons, and emotional moments such as waiting, success, error, empty states, haptics and sound.",
+  "author": {
+    "name": "Ulaş Can Dündar",
+    "url": "https://github.com/ulascandundar"
+  },
+  "homepage": "https://github.com/ulascandundar/character-and-motion-psychology",
+  "repository": "https://github.com/ulascandundar/character-and-motion-psychology",
+  "license": "MIT",
+  "keywords": [
+    "motion-design",
+    "animation",
+    "mascot",
+    "character-design",
+    "ux",
+    "psychology",
+    "accessibility",
+    "micro-interactions"
+  ]
+}
